@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Se você usar este pacote, cite o artigo e as fontes originais dos dados."
+title: "Pacote de replicação — Quanto tempo precisa durar a cunha? Controles chineses de exportação e valor de projetos brasileiros de terras raras sob risco de reversão"
+authors:
+  - family-names: "Bahia Flores"
+    given-names: "Thiago Henrique"
+    affiliation: "Bacharel em Ciências Econômicas, PUC Minas"
+version: "1.0"
+date-released: "2026-12-10"
+license: MIT
+keywords:
+  - terras raras
+  - controles de exportação
+  - cunha de preços
+  - economia mineral
+  - Brasil

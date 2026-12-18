@@ -1,7 +1,7 @@
 # =============================================================================
 # Replicação oficial — Limites de Rambachan e Roth (2023) no pacote HonestDiD
 # Artigo: Controles chineses de exportação, cunha de preços e viabilidade das
-#         terras raras brasileiras (2020–2026) — Versão v7
+#         terras raras brasileiras (2020–2026) — Versão v8
 #         (Tabela 4, Painel C; Gráfico 2b; Seção 4.1)
 #
 # O que este script reproduz integralmente:
